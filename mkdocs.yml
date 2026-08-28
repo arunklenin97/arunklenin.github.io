@@ -4,7 +4,7 @@
 site_name: Arun K Lenin
 site_url: https://arunklenin97.github.io
 site_author: Arun K Lenin
-site_description: Machine Learning Researcher | LLM Fine-tuning | Synthetic Data Generation | Kaggle Grandmaster
+site_description: Data Scientist working across AI research and production ML — LLM fine-tuning, synthetic data generation, and agentic systems. Kaggle Grandmaster (Notebooks).
 
 copyright: "Copyright &copy; 2026 Arun K Lenin"
 
@@ -70,8 +70,8 @@ theme:
         name: Switch to light mode
   
   font:
-    text: Lato
-    code: Roboto Mono
+    text: Inter
+    code: JetBrains Mono
 
   language: en
   logo: image/logo.svg
@@ -84,6 +84,8 @@ theme:
     - navigation.instant
     - navigation.tracking
     - content.tabs.link
+    - content.code.copy
+    - navigation.top
     - toc.follow
 
 # ============================================================
@@ -98,8 +100,12 @@ plugins:
 # EXTRA CSS and JavaScript
 # ============================================================
 extra_css:
+  - css/theme.css
   - css/custom.css
   - css/extra.css
+
+extra_javascript:
+  - js/site.js
 
 # ============================================================
 # NAVIGATION STRUCTURE

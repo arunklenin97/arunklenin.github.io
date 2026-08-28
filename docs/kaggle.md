@@ -1,49 +1,80 @@
 # Kaggle
 
-**Kaggle Grandmaster** (Notebooks) · top ~300 globally · [kaggle.com/arunklenin](https://www.kaggle.com/arunklenin)
+<div class="hero-body" markdown>
+
+<p class="hero-eyebrow">Grandmaster · Notebooks</p>
+
+<p class="hero-tagline" markdown>**Kaggle Grandmaster (Notebooks)** — currently top ~300 globally, peak rank #34. Profile: [kaggle.com/arunklenin](https://www.kaggle.com/arunklenin)</p>
 
 <div class="hero-stats" markdown>
-  <span class="stat-chip"><strong>#34</strong> highest global rank</span>
+  <span class="stat-chip"><strong>Peak #34</strong> highest global rank</span>
   <span class="stat-chip"><strong>1st</strong> Binary Classification of Insurance Cross Selling</span>
   <span class="stat-chip"><strong>2nd</strong> BitGrit NFT Prize Prediction, global</span>
-  <span class="stat-chip"><strong>20k+</strong> views on reference notebook</span>
 </div>
+
+</div>
+
+<span class="eyebrow">Podium finishes</span>
 
 ## Competition Results
 
+<div class="reveal" markdown>
+
 - **1st place** — Binary Classification of Insurance Cross Selling
-- **2nd place globally** — BitGrit NFT Prize Prediction
-- Four further top-10 finishes across classification and forecasting competitions
+- **2nd place globally** — BitGrit NFT Prize Prediction ($1,000 and an NFT token)
+- **Gold medal** — Iterative CatBoost Imputer, a two-stage iterative imputation approach for categorical and numerical features
+
+</div>
+
+<span class="eyebrow">Beyond Kaggle</span>
+
+## Other Competitions
+
+<div class="reveal" markdown>
+
+- **4th of 2,931** — AmExpert 2021, American Express machine learning hackathon
+- **AIR 15** — Univ.AI Hackathon, awarded a certificate of excellence in the Geoffrey Hinton Fellowship
+- **9th globally** — Wells Fargo customer attrition NLP challenge, one of two Indian teams in the top 10
+
+</div>
+
+<span class="eyebrow">Community reference</span>
 
 ## Notable Notebook
 
-**[Space Titanic: EDA & Advanced Feature Engineering](https://www.kaggle.com/code/arunklenin/space-titanic-eda-advanced-feature-engineering)** held the highest public score on the competition for over two years, with 20,000+ views and 4,000+ forks — used by the community as a reference implementation.
+<div class="pub-card reveal" markdown>
+
+**[Space Titanic: EDA & Advanced Feature Engineering](https://www.kaggle.com/code/arunklenin/space-titanic-eda-advanced-feature-engineering)** held the highest public score on the competition for over two years and has been forked 4,000+ times — used by the community as a reference implementation.
+
+</div>
+
+<span class="eyebrow">Where I compete</span>
 
 ## Areas of Focus
 
 <div class="focus-grid" markdown>
 
-<div class="focus-card" markdown>
+<div class="focus-card reveal" markdown>
 <div class="focus-card-title" markdown>:material-set-split: Classification at Scale</div>
 <p class="focus-card-desc" markdown>Binary and multi-class classification across large, real-world datasets.</p>
 </div>
 
-<div class="focus-card" markdown>
+<div class="focus-card reveal" markdown>
 <div class="focus-card-title" markdown>:material-tune: Feature Engineering</div>
 <p class="focus-card-desc" markdown>Domain-driven feature engineering and selection.</p>
 </div>
 
-<div class="focus-card" markdown>
+<div class="focus-card reveal" markdown>
 <div class="focus-card-title" markdown>:material-layers-triple-outline: Ensemble Methods</div>
 <p class="focus-card-desc" markdown>Robust prediction through model diversity and stacking.</p>
 </div>
 
-<div class="focus-card" markdown>
+<div class="focus-card reveal" markdown>
 <div class="focus-card-title" markdown>:material-chart-timeline-variant: Time Series Forecasting</div>
 <p class="focus-card-desc" markdown>Statistical and ML approaches to forecasting problems.</p>
 </div>
 
-<div class="focus-card" markdown>
+<div class="focus-card reveal" markdown>
 <div class="focus-card-title" markdown>:material-magnify-scan: Exploratory Data Analysis</div>
 <p class="focus-card-desc" markdown>Structured EDA to guide modeling decisions early.</p>
 </div>

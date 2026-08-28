@@ -3,18 +3,24 @@
 <div class="highlights-strip" markdown>
   <span class="stat-chip"><strong>5+ yrs</strong> across AI research, risk analytics & fintech</span>
   <span class="stat-chip"><strong>3</strong> organizations: CBA, Wells Fargo, ICICI Bank</span>
-  <span class="stat-chip"><strong>1</strong> lead-author publication (EMNLP 2026, under review)</span>
+  <span class="stat-chip"><strong>Lead author</strong> EmbGen preprint (arXiv)</span>
 </div>
 
 <div class="timeline" markdown>
 
-<div class="timeline-entry" markdown>
+<div class="timeline-entry reveal" markdown>
 
 ## :material-bank: Commonwealth Bank of Australia — AI Labs
 
-> :material-map-marker: _Bengaluru, India_
+<div class="timeline-meta" markdown>
+<span class="timeline-date">Bengaluru, India</span>
+</div>
 
-### Data Scientist · Jul 2026 – present
+### Data Scientist
+
+<div class="timeline-meta" markdown>
+<span class="timeline-date">Jul 2026 – present</span>
+</div>
 
 Knowledge representation, LLM fine-tuning, model compression, and agentic AI safety research.
 
@@ -32,9 +38,13 @@ Knowledge representation, LLM fine-tuning, model compression, and agentic AI saf
 
 </div>
 
-<div class="timeline-entry" markdown>
+<div class="timeline-entry reveal" markdown>
 
-### Senior Associate Data Scientist · 2024 – Jun 2026
+### Senior Associate Data Scientist
+
+<div class="timeline-meta" markdown>
+<span class="timeline-date">2024 – Jun 2026</span>
+</div>
 
 Applied research team covering LLM fine-tuning, agentic AI systems, and MLOps, with a focus on knowledge-representation-driven system design for downstream task performance.
 
@@ -44,7 +54,7 @@ Applied research team covering LLM fine-tuning, agentic AI systems, and MLOps, w
 
 - Generates training data that captures concept relationships across documents
 - Outperformed existing baselines on internal benchmarks
-- Published as lead author; see [Publications](#publications)
+- Lead author; see [Research](#research)
 
 **LLM Fine-tuning**
 
@@ -59,11 +69,15 @@ Applied research team covering LLM fine-tuning, agentic AI systems, and MLOps, w
 
 </div>
 
-<div class="timeline-entry timeline-entry--muted" markdown>
+<div class="timeline-entry timeline-entry--muted reveal" markdown>
 
 ## :material-finance: Wells Fargo — Senior Quantitative Model Solutions Specialist
 
-Jul 2022 – Jun 2024 · :material-map-marker: _Bengaluru, India_
+<div class="timeline-meta" markdown>
+<span class="timeline-date">Jul 2022 – Jun 2024</span>
+<span class="timeline-sep">·</span>
+<span class="timeline-date">Bengaluru, India</span>
+</div>
 
 Quantitative modeling, economic forecasting, and production ML systems in financial risk.
 
@@ -89,11 +103,15 @@ Quantitative modeling, economic forecasting, and production ML systems in financ
 
 </div>
 
-<div class="timeline-entry timeline-entry--muted" markdown>
+<div class="timeline-entry timeline-entry--muted reveal" markdown>
 
 ## :material-bank-outline: ICICI Bank — Manager 1, Risk Analytics
 
-Oct 2020 – Jun 2022 · :material-map-marker: _Mumbai, India_
+<div class="timeline-meta" markdown>
+<span class="timeline-date">Oct 2020 – Jun 2022</span>
+<span class="timeline-sep">·</span>
+<span class="timeline-date">Mumbai, India</span>
+</div>
 
 Risk modeling, statistical profiling, and production model monitoring for the retail portfolio.
 
@@ -124,19 +142,27 @@ Risk modeling, statistical profiling, and production model monitoring for the re
 
 </div>
 
----
+<span class="eyebrow">Preprint</span>
 
-## Publications
+## Research
 
-**[EmbGen: Teaching with Reassembled Corpora](https://arxiv.org/abs/2605.19394)**
-Arun K Lenin, Kai Rouse, Andrea Nicastro, Anna Leontjeva
-Lead author · arXiv:2605.19394 · under review, EMNLP 2026
+<div class="pub-card reveal" markdown>
+
+<p class="pub-card-title" markdown>[EmbGen: Teaching with Reassembled Corpora](https://arxiv.org/abs/2605.19394)</p>
+
+<p class="pub-card-authors" markdown>Arun K Lenin, Kai Rouse, Andrea Nicastro, Anna Leontjeva</p>
+
+<p class="pub-card-meta" markdown>Lead author · arXiv:2605.19394 · May 2026</p>
 
 A synthetic data generation algorithm for LLM fine-tuning that captures how concepts relate across a document rather than in isolation; outperformed existing baselines on internal benchmarks.
 
----
+</div>
+
+<span class="eyebrow">Academic foundation</span>
 
 ## Education
+
+<div class="reveal" markdown>
 
 **B.Tech in Chemical Engineering** (Minor: Data Driven Modeling & Systems Engineering)
 Indian Institute of Technology Madras — 2020
@@ -159,29 +185,60 @@ Coursework: Applied Time Series Analysis, Multivariate Data Analysis, Machine Le
     - SVM implementation (linear, quadratic, and Gaussian kernels)
     - 91% accuracy using grid search and 10-fold cross-validation
 
----
+</div>
+
+<span class="eyebrow">Beyond the work</span>
 
 ## Community & Mentoring
+
+<div class="reveal" markdown>
 
 - **Hackathon Problem Design** — designed the problem statement for a CBA India hackathon within two months of joining, and for the Gen AI Banking Hackathon, a three-week program guiding 30 graduate hires through real, use-case-driven projects
 - **Competitive ML Learning Programme** — co-built a community learning program
 - **Mentoring** — guided junior data scientists through independent research projects
 - **Campus Recruitment** — designed coding assessments and recruited at IITs
 
----
+</div>
+
+<span class="eyebrow">Toolkit</span>
 
 ## Technical Skills
 
-**Languages:** Python, PySpark, R, SQL, MATLAB, Bash
+<div class="skills-grid" markdown>
 
-**ML / Deep Learning:** LLM fine-tuning, synthetic data generation, data selection (SIFT/submodular), NER/PII detection, ensemble methods, multimodal VLM fine-tuning, reinforcement learning, pruning & knowledge distillation
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">Languages</span>
+<p class="skill-card-items" markdown>Python, PySpark, R, SQL, MATLAB, Bash</p>
+</div>
 
-**Algorithms & Statistics:** UMAP, HDBSCAN, Gaussian Processes, K-means clustering, PSI/CSI analysis, submodular optimization, drift detection
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">ML / Deep Learning</span>
+<p class="skill-card-items" markdown>LLM fine-tuning, synthetic data generation, data selection (SIFT/submodular), NER/PII detection, ensemble methods, multimodal VLM fine-tuning, reinforcement learning, pruning & knowledge distillation</p>
+</div>
 
-**NLP & Evaluation:** RoBERTa, AllenNLP, BERT, GENSIM, TF-IDF, LLM-as-judge evaluation
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">Algorithms & Statistics</span>
+<p class="skill-card-items" markdown>UMAP, HDBSCAN, Gaussian Processes, K-means clustering, PSI/CSI analysis, submodular optimization, drift detection</p>
+</div>
 
-**Cloud & Infrastructure:** AWS SageMaker, HyperPod, vLLM, Kubernetes, distributed training
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">NLP & Evaluation</span>
+<p class="skill-card-items" markdown>RoBERTa, AllenNLP, BERT, GENSIM, TF-IDF, LLM-as-judge evaluation</p>
+</div>
 
-**MLOps & Tools:** MLflow, Optuna, H2O.ai, Tableau, modular OO architecture, reproducible experiment tracking
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">Cloud & Infrastructure</span>
+<p class="skill-card-items" markdown>AWS SageMaker, HyperPod, vLLM, Kubernetes, distributed training</p>
+</div>
 
-**Libraries:** Keras, NumPy, Pandas, NLTK, Gensim, Scikit-learn
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">MLOps & Tools</span>
+<p class="skill-card-items" markdown>MLflow, Optuna, H2O.ai, Tableau, modular OO architecture, reproducible experiment tracking</p>
+</div>
+
+<div class="skill-card reveal" markdown>
+<span class="skill-card-label">Libraries</span>
+<p class="skill-card-items" markdown>Keras, NumPy, Pandas, NLTK, Gensim, Scikit-learn</p>
+</div>
+
+</div>

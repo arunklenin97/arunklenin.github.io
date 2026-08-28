@@ -1,0 +1,285 @@
+/* ============================================================
+   THEME TOKENS — single source of truth for the design system.
+   Loaded first; custom.css and extra.css consume these.
+   ============================================================ */
+
+/* ---- Light scheme (Material "default") ---- */
+
+[data-md-color-scheme="default"] {
+  --al-canvas: #fbfbfa;
+  --al-surface: #ffffff;
+  --al-card: #ffffff;
+  --al-card-hover: #ffffff;
+  --al-border: rgba(0, 0, 0, 0.09);
+  --al-border-strong: rgba(0, 0, 0, 0.18);
+  --al-text: #16181d;
+  --al-muted: #5b6169;
+  --al-faint: #878d95;
+  --al-accent: #b07800;
+  --al-accent-bright: #d99400;
+  --al-accent-tint: rgba(176, 120, 0, 0.10);
+  --al-accent-glow: rgba(176, 120, 0, 0.16);
+  --al-glow-1: rgba(176, 120, 0, 0.10);
+  --al-glow-2: rgba(70, 110, 190, 0.08);
+  --al-dot: rgba(0, 0, 0, 0.06);
+  --al-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), 0 8px 24px rgba(0, 0, 0, 0.05);
+  --al-shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.05), 0 16px 40px rgba(0, 0, 0, 0.10);
+
+  /* Map Material's own variables onto the palette */
+  --md-default-bg-color: var(--al-canvas);
+  --md-default-fg-color: var(--al-text);
+  --md-default-fg-color--light: var(--al-muted);
+  --md-default-fg-color--lighter: var(--al-faint);
+  --md-default-fg-color--lightest: var(--al-border);
+  --md-typeset-a-color: var(--al-accent);
+  --md-accent-fg-color: var(--al-accent);
+  --md-code-bg-color: #f2f2f0;
+  --md-code-fg-color: #16181d;
+
+  /* Footer sits transparent over the canvas, so it needs canvas-side text */
+  --md-footer-bg-color: transparent;
+  --md-footer-bg-color--dark: transparent;
+  --md-footer-fg-color: var(--al-text);
+  --md-footer-fg-color--light: var(--al-muted);
+  --md-footer-fg-color--lighter: var(--al-faint);
+}
+
+/* ---- Dark scheme (Material "slate") — the primary design ---- */
+
+[data-md-color-scheme="slate"] {
+  --al-canvas: #08090b;
+  --al-surface: #0f1115;
+  --al-card: rgba(255, 255, 255, 0.028);
+  --al-card-hover: rgba(255, 255, 255, 0.055);
+  --al-border: rgba(255, 255, 255, 0.09);
+  --al-border-strong: rgba(255, 255, 255, 0.20);
+  --al-text: #e8eaed;
+  --al-muted: #9aa0a8;
+  --al-faint: #6e747c;
+  --al-accent: #ffc857;
+  --al-accent-bright: #ffd77a;
+  --al-accent-tint: rgba(255, 200, 87, 0.12);
+  --al-accent-glow: rgba(255, 200, 87, 0.20);
+  --al-glow-1: rgba(255, 200, 87, 0.13);
+  --al-glow-2: rgba(90, 130, 255, 0.10);
+  --al-dot: rgba(255, 255, 255, 0.05);
+  --al-shadow: 0 1px 2px rgba(0, 0, 0, 0.5), 0 8px 24px rgba(0, 0, 0, 0.35);
+  --al-shadow-lift: 0 2px 4px rgba(0, 0, 0, 0.5), 0 18px 44px rgba(0, 0, 0, 0.5);
+
+  --md-default-bg-color: var(--al-canvas);
+  --md-default-fg-color: var(--al-text);
+  --md-default-fg-color--light: var(--al-muted);
+  --md-default-fg-color--lighter: var(--al-faint);
+  --md-default-fg-color--lightest: var(--al-border);
+  --md-typeset-a-color: var(--al-accent);
+  --md-accent-fg-color: var(--al-accent);
+  --md-code-bg-color: #101318;
+  --md-code-fg-color: #e8eaed;
+
+  --md-footer-bg-color: transparent;
+  --md-footer-bg-color--dark: transparent;
+  --md-footer-fg-color: var(--al-text);
+  --md-footer-fg-color--light: var(--al-muted);
+  --md-footer-fg-color--lighter: var(--al-faint);
+}
+
+/* ---- Scale: 4px spacing base, radii, motion ---- */
+
+:root {
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 14px;
+  --r-pill: 999px;
+
+  --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --dur: 220ms;
+}
+
+/* ============================================================
+   BASE TYPOGRAPHY
+   ============================================================ */
+
+body {
+  background: var(--al-canvas);
+}
+
+.md-typeset {
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+  color: var(--al-text);
+  letter-spacing: -0.005em;
+}
+
+.md-typeset h1 {
+  font-size: clamp(1.75rem, 1.2rem + 2vw, 2.4rem);
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1.12;
+  color: var(--al-text);
+  margin: 0 0 var(--sp-5);
+}
+
+.md-typeset h2 {
+  font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.55rem);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--al-text);
+  margin: var(--sp-7) 0 var(--sp-4);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--al-border);
+}
+
+.md-typeset h3 {
+  font-size: 1.05rem;
+  font-weight: 650;
+  letter-spacing: -0.014em;
+  color: var(--al-text);
+  margin: var(--sp-5) 0 var(--sp-2);
+}
+
+.md-typeset h4 {
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--al-muted);
+  text-transform: uppercase;
+  margin: var(--sp-5) 0 var(--sp-2);
+}
+
+.md-typeset p,
+.md-typeset li {
+  color: var(--al-muted);
+  line-height: 1.68;
+}
+
+.md-typeset strong {
+  color: var(--al-text);
+  font-weight: 620;
+}
+
+.md-typeset hr {
+  border-bottom: 1px solid var(--al-border);
+  margin: var(--sp-7) 0;
+}
+
+.md-typeset a {
+  color: var(--al-accent);
+  text-decoration-color: color-mix(in srgb, var(--al-accent) 40%, transparent);
+  text-underline-offset: 0.18em;
+  transition: color var(--dur) var(--ease);
+}
+
+.md-typeset a:hover {
+  color: var(--al-accent-bright);
+}
+
+/* Monospace numerals wherever a figure carries meaning */
+.al-num,
+.stat-chip strong,
+.timeline-date {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Section eyebrow: monospace micro-label above a heading ---- */
+
+.eyebrow {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--al-faint);
+  margin: var(--sp-7) 0 calc(-1 * var(--sp-2));
+}
+
+.eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 14px;
+  height: 1px;
+  vertical-align: middle;
+  margin-right: 0.6em;
+  background: var(--al-accent);
+}
+
+/* Markdown wraps a bare eyebrow span in a <p>; make that wrapper
+   transparent so the eyebrow controls its own spacing. */
+.md-typeset p:has(> .eyebrow) {
+  margin: 0;
+}
+
+/* An eyebrow owns the space above its heading, so drop the h2 rule */
+.eyebrow + h2,
+.md-typeset p:has(> .eyebrow) + h2 {
+  border-top: 0;
+  padding-top: 0;
+  margin-top: var(--sp-3);
+}
+
+/* ============================================================
+   FOCUS VISIBILITY
+   ============================================================ */
+
+a:focus-visible,
+button:focus-visible,
+.focus-card:focus-visible,
+.contact-card:focus-visible {
+  outline: 2px solid var(--al-accent);
+  outline-offset: 3px;
+  border-radius: var(--r-sm);
+}
+
+/* ============================================================
+   SCROLL REVEAL
+   Elements start hidden only once JS has confirmed it will
+   animate them (html.js-reveal), so no-JS users see content.
+   ============================================================ */
+
+html.js-reveal .reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 620ms var(--ease), transform 620ms var(--ease);
+}
+
+html.js-reveal .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ============================================================
+   REDUCED MOTION — neutralize everything
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  html.js-reveal .reveal,
+  html.js-reveal .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

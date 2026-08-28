@@ -24,16 +24,16 @@
   border-radius: 999px;
   padding: 5px 14px;
   font-size: 13px;
-  border: 1px solid var(--md-default-fg-color--lighter);
-  color: var(--md-default-fg-color--light);
+  border: 1px solid var(--al-faint);
+  color: var(--al-muted);
   text-decoration: none;
   transition: border-color 0.15s, color 0.15s, background 0.15s;
 }
 
 .aotd-pill:hover {
-  border-color: var(--md-default-fg-color);
-  color: var(--md-default-fg-color);
-  background: var(--md-default-fg-color--lightest);
+  border-color: var(--al-text);
+  color: var(--al-text);
+  background: var(--al-border);
 }
 
 /* ============================================================
@@ -48,12 +48,12 @@ html {
 /* Highlight animation: 5 seconds then fade to normal */
 @keyframes highlight-fade {
   0% {
-    border-color: var(--md-accent-fg-color);
-    box-shadow: 0 0 0 2px var(--md-accent-fg-color);
+    border-color: var(--al-accent);
+    box-shadow: 0 0 0 2px var(--al-accent);
   }
 
   100% {
-    border-color: var(--md-default-fg-color--lightest);
+    border-color: var(--al-border);
     box-shadow: none;
   }
 }
@@ -66,31 +66,31 @@ html {
 
 .aotd-card {
   display: block;
-  border: 1px solid var(--md-default-fg-color--lightest);
-  border-radius: 8px;
+  border: 1px solid var(--al-border);
+  border-radius: var(--r-lg);
   padding: 1rem 1.25rem;
   margin-bottom: 12px;
-  background: var(--md-default-bg-color);
+  background: var(--al-canvas);
   transition: border-color 0.15s;
 }
 
 /* Add a subtle background highlight animation */
 .aotd-card:target {
-  border-color: var(--md-accent-fg-color);
-  box-shadow: 0 0 0 2px var(--md-accent-fg-color);
-  background: var(--md-code-bg-color);
+  border-color: var(--al-accent);
+  box-shadow: 0 0 0 2px var(--al-accent);
+  background: var(--al-card);
   /* Optional: subtle bg highlight */
 }
 
 .aotd-card:hover {
-  border-color: var(--md-default-fg-color--lighter);
+  border-color: var(--al-faint);
 }
 
 /* ---- Typography inside cards ---- */
 
 .aotd-rank {
   font-size: 11px;
-  color: var(--md-default-fg-color--light);
+  color: var(--al-muted);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin-bottom: 6px;
@@ -100,7 +100,7 @@ html {
   display: block;
   font-size: 15px;
   font-weight: 500;
-  color: var(--md-typeset-a-color);
+  color: var(--al-accent);
   line-height: 1.4;
   margin-bottom: 8px;
   text-decoration: none;
@@ -122,10 +122,10 @@ html {
 .aotd-badge {
   font-size: 11px;
   padding: 2px 8px;
-  border-radius: 4px;
-  border: 1px solid var(--md-default-fg-color--lightest);
-  color: var(--md-default-fg-color--light);
-  background: var(--md-default-fg-color--lightest);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--al-border);
+  color: var(--al-muted);
+  background: var(--al-border);
 }
 
 /* Source badge tints — light mode */
@@ -172,7 +172,7 @@ html {
 
 .aotd-summary {
   font-size: 13px;
-  color: var(--md-default-fg-color--light);
+  color: var(--al-muted);
   line-height: 1.6;
   margin-bottom: 10px;
 }
@@ -188,23 +188,23 @@ html {
 
 .aotd-share-label {
   font-size: 11px;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--al-faint);
 }
 
 .aotd-share-btn {
   font-size: 11px;
   padding: 3px 9px;
-  border-radius: 4px;
-  border: 1px solid var(--md-default-fg-color--lightest);
-  color: var(--md-default-fg-color--light);
+  border-radius: var(--r-sm);
+  border: 1px solid var(--al-border);
+  color: var(--al-muted);
   background: transparent;
   text-decoration: none;
   transition: all 0.15s;
 }
 
 .aotd-share-btn:hover {
-  background: var(--md-default-fg-color--lightest);
-  border-color: var(--md-default-fg-color--lighter);
+  background: var(--al-border);
+  border-color: var(--al-faint);
 }
 
 /* Platform colour on hover (text only) */
@@ -218,7 +218,7 @@ html {
 }
 
 .aotd-share-btn--x:hover {
-  color: var(--md-default-fg-color);
+  color: var(--al-text);
 }
 
 /* ---- Footer ---- */
@@ -226,8 +226,8 @@ html {
 .aotd-footer {
   display: block;
   font-size: 13px;
-  color: var(--md-default-fg-color--lighter);
-  border-top: 1px solid var(--md-default-fg-color--lightest);
+  color: var(--al-faint);
+  border-top: 1px solid var(--al-border);
   padding-top: 1rem;
   margin-top: 2rem;
 }
@@ -236,7 +236,7 @@ html {
 
 .aotd-attribution {
   font-size: 12px;
-  color: var(--md-default-fg-color--lighter);
+  color: var(--al-faint);
   margin-top: 0.5rem;
 }
 
