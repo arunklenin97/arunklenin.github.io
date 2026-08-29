@@ -1039,3 +1039,204 @@
     margin-top: var(--sp-6);
   }
 }
+
+/* ============================================================
+   CASE STUDY
+   Editorial layout for long-form project narratives. Built for
+   a site with no photography: the visual rhythm comes from type
+   scale, full-bleed tinted bands, and numeric rails instead of
+   images.
+   ============================================================ */
+
+/* --- Teaser card (used on kaggle.md to link into a study) --- */
+.cs-teaser {
+  display: block;
+  position: relative;
+  padding: var(--sp-6);
+  border: 1px solid var(--al-border);
+  border-radius: var(--r-lg);
+  background: var(--al-card);
+  overflow: hidden;
+  transition: border-color var(--dur) var(--ease),
+              background var(--dur) var(--ease),
+              transform var(--dur) var(--ease);
+}
+.md-typeset a.cs-teaser { color: inherit; }
+.cs-teaser:hover {
+  border-color: var(--al-border-strong);
+  background: var(--al-card-hover);
+  transform: translateY(-2px);
+}
+/* Accent rail down the left edge, thickening on hover. */
+.cs-teaser::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 3px;
+  background: linear-gradient(180deg, var(--al-accent), transparent);
+  transition: width var(--dur) var(--ease);
+}
+.cs-teaser:hover::before { width: 5px; }
+
+.cs-teaser-eyebrow {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--al-accent);
+  margin-bottom: var(--sp-3);
+}
+.md-typeset .cs-teaser-title {
+  font-size: 1.45rem;
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 0 0 var(--sp-3);
+  color: var(--al-text);
+}
+.md-typeset .cs-teaser-desc {
+  margin: 0;
+  color: var(--al-muted);
+  max-width: 60ch;
+}
+.cs-teaser-more {
+  display: inline-block;
+  margin-top: var(--sp-4);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--al-accent);
+}
+.cs-teaser-more::after {
+  content: " \2192";
+  transition: transform var(--dur) var(--ease);
+  display: inline-block;
+}
+.cs-teaser:hover .cs-teaser-more::after { transform: translateX(3px); }
+
+/* --- Study hero: oversized type, lots of air --- */
+.cs-hero { padding: var(--sp-7) 0 var(--sp-6); }
+.md-typeset .cs-hero h1,
+.md-typeset .cs-hero-title {
+  font-size: clamp(2.1rem, 5.5vw, 3.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  font-weight: 650;
+  margin: var(--sp-3) 0 var(--sp-5);
+  max-width: 18ch;
+}
+.md-typeset .cs-hero-lede {
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  line-height: 1.55;
+  color: var(--al-muted);
+  max-width: 62ch;
+  margin: 0;
+}
+
+/* --- "At a glance" numeric rail: stands in for a hero image --- */
+.cs-glance {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1px;
+  margin: var(--sp-7) 0;
+  background: var(--al-border);
+  border: 1px solid var(--al-border);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+}
+.cs-glance-item {
+  background: var(--al-canvas);
+  padding: var(--sp-5) var(--sp-4);
+}
+.cs-glance-value {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 650;
+  line-height: 1.1;
+  color: var(--al-accent);
+  letter-spacing: -0.01em;
+}
+.cs-glance-label {
+  display: block;
+  margin-top: var(--sp-2);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--al-faint);
+}
+
+/* --- Full-bleed tinted band, for breaking up long narrative --- */
+.cs-band {
+  position: relative;
+  padding: var(--sp-7) var(--sp-6);
+  margin: var(--sp-8) 0;
+  border-radius: var(--r-lg);
+  background: var(--al-accent-tint);
+  border: 1px solid var(--al-border);
+}
+.md-typeset .cs-band > :first-child { margin-top: 0; }
+.md-typeset .cs-band > :last-child { margin-bottom: 0; }
+
+/* Pull-quote / key-takeaway treatment. */
+.md-typeset .cs-pullquote {
+  font-size: clamp(1.15rem, 2.2vw, 1.6rem);
+  line-height: 1.35;
+  font-weight: 550;
+  letter-spacing: -0.01em;
+  color: var(--al-text);
+  border-left: 3px solid var(--al-accent);
+  padding-left: var(--sp-5);
+  margin: var(--sp-7) 0;
+  max-width: 46ch;
+}
+
+/* --- Step list for the approach narrative --- */
+.cs-steps { counter-reset: cs-step; list-style: none; padding: 0; margin: var(--sp-6) 0; }
+.md-typeset .cs-steps > li {
+  counter-increment: cs-step;
+  position: relative;
+  padding: 0 0 var(--sp-6) var(--sp-7);
+  margin: 0;
+  border-left: 1px solid var(--al-border);
+}
+.md-typeset .cs-steps > li:last-child { border-left-color: transparent; padding-bottom: 0; }
+.md-typeset .cs-steps > li::before {
+  content: counter(cs-step);
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translateX(-50%);
+  width: 1.75rem;
+  height: 1.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--r-pill);
+  background: var(--al-canvas);
+  border: 1px solid var(--al-border-strong);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--al-accent);
+}
+.md-typeset .cs-step-title {
+  font-weight: 600;
+  color: var(--al-text);
+  margin: 0 0 var(--sp-2);
+}
+
+/* --- Back link --- */
+.cs-back {
+  display: inline-block;
+  margin-bottom: var(--sp-5);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--al-faint);
+}
+.md-typeset a.cs-back:hover { color: var(--al-accent); }
+
+@media screen and (max-width: 44em) {
+  .cs-band { padding: var(--sp-6) var(--sp-4); }
+  .md-typeset .cs-steps > li { padding-left: var(--sp-6); }
+}
