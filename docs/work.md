@@ -1,7 +1,7 @@
 # Experience
 
 <div class="highlights-strip" markdown>
-  <span class="stat-chip"><strong>5+ yrs</strong> across AI research, risk analytics & fintech</span>
+  <span class="stat-chip"><strong>6+ yrs</strong> across AI research, risk analytics & fintech</span>
   <span class="stat-chip"><strong>3</strong> organizations: CBA, Wells Fargo, ICICI Bank</span>
   <span class="stat-chip"><strong>Lead author</strong> EmbGen preprint (arXiv)</span>
 </div>
@@ -10,7 +10,7 @@
 
 <div class="timeline-entry reveal" markdown>
 
-## :material-bank: Commonwealth Bank of Australia — AI Labs
+## :material-bank: Commonwealth Bank of Australia, AI Labs
 
 <div class="timeline-meta" markdown>
 <span class="timeline-date">Bengaluru, India</span>
@@ -19,22 +19,24 @@
 ### Data Scientist
 
 <div class="timeline-meta" markdown>
-<span class="timeline-date">Jul 2026 – present</span>
+<span class="timeline-date">Jul 2026 - present</span>
 </div>
 
 Knowledge representation, LLM fine-tuning, model compression, and agentic AI safety research.
 
 **Customer Privacy Protection: NER Fine-tuning & Model Compression**
 
-- Designed a synthetic data generation framework to fine-tune NER models for customer privacy detection
-- Merged fine-tuned model variants using model souping, and applied Viterbi decoding with custom loss functions to improve sequence-level accuracy
-- Used structured pruning and knowledge distillation to produce a compact, low-latency model with under 1% performance drop from the teacher model
+- Replaced a deterministic, rule-based system for detecting customer personal identifiers with a fine-tuned NER model
+- Designed a custom synthetic data generation framework to build the training set, improving accuracy ~15% over fine-tuning directly on the limited, noisy real data available
+- Merged fine-tuned variants using model souping, and applied Viterbi decoding with custom loss functions to lift sequence-level accuracy
+- Compressed the model with structured pruning and distillation to roughly half the size and 2-3× faster inference than the teacher, at under 1% performance drop, the deciding factor for deployment latency and cost
 
-**Agentic System User-Vulnerability Research**
+**Agentic AI Safety: User Vulnerability Research**
 
-- Built an end-to-end framework simulating vulnerability scenarios that arise while users interact with agentic systems on a primary task
-- Built an evaluation pipeline to assess a benchmark dataset of these scenarios
-- Studied frontier LLM behavior under different vulnerable circumstances as part of a responsible AI research effort
+- Researching how LLMs behave when a user discloses a vulnerability (mental health pressure, financial hardship, bereavement) as a secondary concern while pursuing a primary task in an agentic system
+- Built the scenario simulation framework and the evaluation pipeline over a benchmark of these scenarios
+- Benchmarked behavior across defined vulnerability classes and model families (Claude, GPT, and open-weight models), to establish which models handle which forms of vulnerability and what additional safeguards each requires
+- Under review, NeurIPS 2026
 
 </div>
 
@@ -43,7 +45,7 @@ Knowledge representation, LLM fine-tuning, model compression, and agentic AI saf
 ### Senior Associate Data Scientist
 
 <div class="timeline-meta" markdown>
-<span class="timeline-date">2024 – Jun 2026</span>
+<span class="timeline-date">2024 - Jun 2026</span>
 </div>
 
 Applied research team covering LLM fine-tuning, agentic AI systems, and MLOps, with a focus on knowledge-representation-driven system design for downstream task performance.
@@ -59,8 +61,17 @@ Applied research team covering LLM fine-tuning, agentic AI systems, and MLOps, w
 **LLM Fine-tuning**
 
 - Fine-tuned an open-source LLM for a customer-facing banking task using an adapted Synthetic Continued Pretraining approach to generate large volumes of training data from noisy, insufficient real data
-- Outperformed frontier closed-weight models, with the fine-tuned model learning internal bank taxonomy and responding more accurately to customer problems
+- Outperformed frontier closed-weight models on binary accuracy across multiple internal use cases, with the fine-tuned model learning internal bank taxonomy and responding more accurately to customer problems
 - Enabled production deployment of an open-source model in place of external APIs
+
+**Drift & Anomaly Detection for Deployed Agents**
+
+- Designed a methodology detecting both distributional drift and semantic anomalies in production Gen AI agents, combining embedding-based domain representation with LLM-scored neighbourhood retrieval
+- Outperformed projected Wasserstein distance on drift detection and Local Outlier Factor on anomaly detection across the evaluation datasets
+
+**Customer Vulnerability Detection (PoC)**
+
+- Built the proof of concept the safety research above grew out of, identifying customer vulnerability in conversation so downstream systems can apply the right policy response, whether escalation, a support channel, or none
 
 **Infrastructure & Tooling**
 
@@ -71,21 +82,22 @@ Applied research team covering LLM fine-tuning, agentic AI systems, and MLOps, w
 
 <div class="timeline-entry timeline-entry--muted reveal" markdown>
 
-## :material-finance: Wells Fargo — Senior Quantitative Model Solutions Specialist
+## :material-finance: Wells Fargo: Senior Quantitative Model Solutions Specialist
 
 <div class="timeline-meta" markdown>
-<span class="timeline-date">Jul 2022 – Jun 2024</span>
+<span class="timeline-date">Jul 2022 - Jun 2024</span>
 <span class="timeline-sep">·</span>
 <span class="timeline-date">Bengaluru, India</span>
 </div>
 
 Quantitative modeling, economic forecasting, and production ML systems in financial risk.
 
-**Economic Data Visualization Tool**
+**Economic Forecast Tool (full stack)**
 
-- Developed a Python tool for dynamic dashboard generation of economic forecasts
-- Automated chart and table creation in PowerPoint templates, generating hundreds of slides within minutes
-- Built an integrated UI for non-technical users
+- Built both the backend and the front end of a tool giving leadership instant access to economic forecasts, including comparison against the previous quarter's forecasts
+- Replaced a manual Excel process that had taken analysts several days each cycle
+- Automated structured chart and table generation directly into PowerPoint templates, producing hundreds of slides within minutes
+- Designed the UI for non-technical users, so leadership could self-serve without an analyst in the loop
 
 **Pre-Provision Net Revenue (PPNR) Model**
 
@@ -97,7 +109,7 @@ Quantitative modeling, economic forecasting, and production ML systems in financ
 **Customer Attrition NLP Challenge**
 
 - 9th place globally out of thousands of entries (one of two Indian teams in the top 10)
-- Built an NLP solution using customer–bank communication data
+- Built an NLP solution using customer-bank communication data
 - Applied RoBERTa, AllenNLP, TF-IDF, BERT, and topic modeling (Gensim)
 - Weighted ensemble models with balanced class weights on PCA components
 
@@ -105,10 +117,10 @@ Quantitative modeling, economic forecasting, and production ML systems in financ
 
 <div class="timeline-entry timeline-entry--muted reveal" markdown>
 
-## :material-bank-outline: ICICI Bank — Manager 1, Risk Analytics
+## :material-bank-outline: ICICI Bank: Manager 1, Risk Analytics
 
 <div class="timeline-meta" markdown>
-<span class="timeline-date">Oct 2020 – Jun 2022</span>
+<span class="timeline-date">Oct 2020 - Jun 2022</span>
 <span class="timeline-sep">·</span>
 <span class="timeline-date">Mumbai, India</span>
 </div>
@@ -165,7 +177,7 @@ A synthetic data generation algorithm for LLM fine-tuning that captures how conc
 <div class="reveal" markdown>
 
 **B.Tech in Chemical Engineering** (Minor: Data Driven Modeling & Systems Engineering)
-Indian Institute of Technology Madras — 2020
+Indian Institute of Technology Madras, 2020
 
 Coursework: Applied Time Series Analysis, Multivariate Data Analysis, Machine Learning for Engineering, Mathematics for Data Science
 
@@ -193,10 +205,10 @@ Coursework: Applied Time Series Analysis, Multivariate Data Analysis, Machine Le
 
 <div class="reveal" markdown>
 
-- **Hackathon Problem Design** — designed the problem statement for a CBA India hackathon within two months of joining, and for the Gen AI Banking Hackathon, a three-week program guiding 30 graduate hires through real, use-case-driven projects
-- **Competitive ML Learning Programme** — co-built a community learning program
-- **Mentoring** — guided junior data scientists through independent research projects
-- **Campus Recruitment** — designed coding assessments and recruited at IITs
+- **Hackathon Problem Design**: designed the problem statement for a CBA India hackathon within two months of joining, and for the Gen AI Banking Hackathon, a three-week program guiding 30 graduate hires through real, use-case-driven projects
+- **Competitive ML Learning Programme**: co-built a community learning program
+- **Mentoring**: guided junior data scientists through independent research projects
+- **Campus Recruitment**: designed coding assessments and recruited at IITs
 
 </div>
 
@@ -213,7 +225,7 @@ Coursework: Applied Time Series Analysis, Multivariate Data Analysis, Machine Le
 
 <div class="skill-card reveal" markdown>
 <span class="skill-card-label">ML / Deep Learning</span>
-<p class="skill-card-items" markdown>LLM fine-tuning, synthetic data generation, data selection (SIFT/submodular), NER/PII detection, ensemble methods, multimodal VLM fine-tuning, reinforcement learning, pruning & knowledge distillation</p>
+<p class="skill-card-items" markdown>LLM fine-tuning, LoRA/QLoRA adaptation, synthetic data generation, data selection (SIFT/submodular), NER/PII detection, ensemble methods, multimodal VLM fine-tuning, reinforcement learning, structured pruning, distillation, quantization</p>
 </div>
 
 <div class="skill-card reveal" markdown>

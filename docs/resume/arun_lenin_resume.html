@@ -11,136 +11,105 @@
     --accent: #8a6d00;
   }
   * { box-sizing: border-box; }
-  html {
-    background: #e8e8e8;
-  }
+  html { background: #e8e8e8; }
   body {
     margin: 0;
     padding: 0;
-  }
-  body {
     font-family: "Helvetica Neue", Arial, "Segoe UI", sans-serif;
     color: var(--ink);
-    font-size: 9.4pt;
-    line-height: 1.24;
+    font-size: 9.6pt;
+    line-height: 1.22;
   }
   .page {
     width: 8.5in;
-    min-height: 11in;
     margin: 0.35in auto;
     background: #fff;
     padding: 0.4in 0.5in;
     box-shadow: 0 0 8px rgba(0,0,0,0.15);
   }
 
+  /* ---- Header ---- */
   header {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
     border-bottom: 2px solid var(--ink);
     padding-bottom: 6px;
     margin-bottom: 9px;
   }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+  }
   header h1 {
-    font-size: 19pt;
+    font-size: 21pt;
     margin: 0;
     letter-spacing: 0.3px;
-  }
-  header .title {
-    font-size: 9.8pt;
-    color: var(--sub);
-    margin-top: 2px;
-  }
-  .contact {
-    text-align: right;
-    font-size: 8.4pt;
-    color: var(--sub);
-    line-height: 1.5;
     white-space: nowrap;
   }
-  .contact a { color: #1a5296; text-decoration: underline; }
-
-  .summary {
-    font-size: 9.2pt;
-    color: #222;
-    margin-bottom: 10px;
+  .strapline {
+    font-size: 10pt;
+    color: var(--sub);
+    margin-top: 4px;
   }
-
-  .layout::after { content: ""; display: table; clear: both; }
-  .side {
-    float: left;
-    width: 30%;
+  .contact {
+    font-size: 8.7pt;
+    color: var(--sub);
+    text-align: right;
+    line-height: 1.45;
+    white-space: nowrap;
   }
-  .main {
-    float: left;
-    width: 68%;
-    margin-left: 2%;
-  }
+  .contact a { color: #1a5296; text-decoration: none; }
+  .contact .sep { color: #aaa; margin: 0 4px; }
+  .contact .open { color: var(--accent); font-weight: 600; }
 
+  /* ---- Sections ---- */
   h2 {
-    font-size: 8.9pt;
+    font-size: 9.4pt;
     text-transform: uppercase;
     letter-spacing: 1px;
     color: var(--accent);
     border-bottom: 1px solid var(--rule);
-    margin: 0 0 4px 0;
+    margin: 0 0 5px 0;
     padding-bottom: 2px;
   }
-  section { margin-bottom: 8px; }
+  section { margin-bottom: 7px; }
 
-  /* Sidebar */
-  .side h3 {
-    font-size: 9pt;
-    margin: 0 0 2px 0;
-  }
-  .skill-group { margin-bottom: 4px; }
-  .skill-group .label {
-    font-weight: 600;
-    font-size: 8.4pt;
-    display: block;
-    margin-bottom: 1px;
-  }
-  .skill-group .items {
-    font-size: 8.2pt;
-    color: #333;
-  }
+  .summary { font-size: 9.4pt; color: #222; margin-bottom: 8px; }
 
-  .edu-degree { font-weight: 600; font-size: 8.8pt; }
-  .edu-org { font-size: 8.4pt; color: var(--sub); }
-  .edu-year { font-size: 8.1pt; color: var(--sub); }
+  ul.bullets { margin: 0; padding-left: 15px; }
+  ul.bullets li { margin-bottom: 1.5px; font-size: 9.05pt; }
 
-  .kaggle-list { margin: 0; padding-left: 14px; font-size: 8.2pt; }
-  .kaggle-list li { margin-bottom: 2px; }
-
-  .leadership { font-size: 8.2pt; color: #333; }
-
-  /* Main column */
-  .role { margin-bottom: 9px; }
+  /* ---- Experience ---- */
+  .role { margin-bottom: 7px; }
+  .role:last-child { margin-bottom: 0; }
+  .role-org-name { font-weight: 700; font-size: 10.5pt; margin-bottom: 1px; }
   .role-head {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
   }
-  .role-title { font-weight: 700; font-size: 9.5pt; }
-  .role-org { font-size: 8.9pt; color: var(--sub); }
-  .role-date { font-size: 8.2pt; color: var(--sub); white-space: nowrap; }
-  .role-blurb { font-size: 8.3pt; color: var(--sub); font-style: italic; margin: 1px 0 3px 0; }
-  .role-org-name { font-weight: 700; font-size: 9.5pt; margin-bottom: 3px; }
-  .subrole { margin-bottom: 6px; }
-  .subrole + .subrole { border-top: 1px dotted var(--rule); padding-top: 5px; }
+  .role-title { font-weight: 700; font-size: 10pt; }
+  .role-org { font-size: 9.4pt; color: var(--sub); font-weight: 400; }
+  .role-date { font-size: 8.8pt; color: var(--sub); white-space: nowrap; }
+  .role-blurb { font-size: 8.9pt; color: var(--sub); font-style: italic; margin: 1px 0 3px 0; }
+  .subrole { margin-bottom: 7px; }
+  .subrole:last-child { margin-bottom: 0; }
+  .subrole + .subrole { border-top: 1px dotted var(--rule); padding-top: 6px; }
 
-  .subgroup { font-weight: 600; font-size: 8.4pt; margin: 4px 0 1px 0; }
-  ul.bullets {
-    margin: 0 0 1px 0;
-    padding-left: 14px;
-  }
-  ul.bullets li {
-    margin-bottom: 1.5px;
-    font-size: 8.4pt;
-  }
+  /* ---- Research ---- */
+  .pub-title { font-size: 9.6pt; font-weight: 600; }
+  .pub-title a { color: #1a5296; text-decoration: none; }
+  .pub-authors { font-size: 8.9pt; color: var(--sub); }
+  .pub-meta { font-size: 8.9pt; color: var(--sub); }
+  .pub-desc { font-size: 9.05pt; margin-top: 2px; }
 
-  .pub-item { font-size: 8.4pt; margin-bottom: 3px; }
-  .pub-item .pub-status { color: var(--sub); }
+  /* ---- Skills / Education / Leadership ---- */
+  .row { font-size: 9.05pt; margin-bottom: 3px; }
+  .row .label { font-weight: 600; }
+  .edu-line { font-size: 9.5pt; }
+  .edu-sub { font-size: 9pt; color: var(--sub); }
+
+  .tk { color: #c0392b; font-weight: 600; }
 
   @media print {
     html, body { background: #fff; }
@@ -148,11 +117,13 @@
       margin: 0;
       box-shadow: none;
       width: auto;
-      min-height: auto;
-      padding: 0.35in 0.5in;
+      padding: 0.4in 0.5in;
     }
     @page { size: letter; margin: 0; background: #fff; }
-    a { color: inherit; }
+    a { color: inherit; text-decoration: none; }
+    section { break-inside: auto; }
+    .role, .subrole { break-inside: avoid; }
+    h2 { break-after: avoid; }
   }
 </style>
 </head>
@@ -160,161 +131,139 @@
 <div class="page">
 
   <header>
-    <div>
+    <div class="header-top">
       <h1>Arun K Lenin</h1>
-      <div class="title">Data Scientist · AI Research &amp; Production ML · Kaggle Grandmaster (Notebooks)</div>
+      <div class="contact">
+        Bengaluru, India <span class="sep">&middot;</span> <span class="open">Open to relocation</span><br>
+        <a href="mailto:arunkaaraparampil1997@gmail.com">arunkaaraparampil1997@gmail.com</a> <span class="sep">&middot;</span> +91 95001 94164<br>
+        <a href="https://linkedin.com/in/arunklenin">linkedin.com/in/arunklenin</a> <span class="sep">&middot;</span> <a href="https://github.com/arunklenin">github.com/arunklenin</a><br>
+        <a href="https://arunklenin97.github.io">arunklenin97.github.io</a> <span class="sep">&middot;</span> <a href="https://www.kaggle.com/arunklenin">kaggle.com/arunklenin</a>
+      </div>
     </div>
-    <div class="contact">
-      Bengaluru, India<br>
-      <a href="mailto:arunkaaraparampil1997@gmail.com">arunkaaraparampil1997@gmail.com</a><br>
-      +91 9500194164<br>
-      <a href="https://linkedin.com/in/arunklenin">linkedin.com/in/arunklenin</a>
-    </div>
+    <div class="strapline">Research &amp; Applied ML &middot; LLM Fine-tuning &middot; Synthetic Data Generation &middot; Model Compression &middot; Agentic AI Safety</div>
   </header>
 
   <div class="summary">
-    Data Scientist working across AI research and production ML — LLM fine-tuning, knowledge representation, and agentic AI systems, with production ML infrastructure experience on AWS. Kaggle Grandmaster (Notebooks), peak rank #34 globally.
+    Applied AI researcher and data scientist at Commonwealth Bank of Australia's AI Labs, working on LLM fine-tuning, synthetic data generation, knowledge representation, model compression, and agentic AI safety. Lead author of <em>EmbGen</em> (arXiv:2605.19394). I build custom synthetic data generation frameworks that make fine-tuning viable where real data is scarce or noisy, then compress the resulting models for latency- and cost-sensitive deployment, repeatedly making the case for open-source models over frontier APIs on domain tasks. Four prior years in quantitative risk and forecasting modeling. Kaggle Grandmaster (Notebooks), peak rank #34 globally.
   </div>
 
-  <div class="layout">
+  <section>
+    <h2>Selected Highlights</h2>
+    <ul class="bullets">
+      <li><strong>Open-source over frontier models:</strong> fine-tuned open-source LLMs that beat frontier closed-weight models on binary accuracy across multiple internal bank use cases, enabling production deployment in place of external APIs.</li>
+      <li><strong>Efficient models:</strong> replaced a deterministic PII-detection system with a fine-tuned NER model. A custom synthetic data generation framework lifted accuracy ~15% over fine-tuning on the raw data available, and pruning with distillation then halved model size and cut latency 2-3x at under 1% drop from the teacher.</li>
+      <li><strong>AI safety research:</strong> leading a study of how frontier and open-weight LLMs behave when users disclose vulnerability mid-task in agentic systems; under review at NeurIPS 2026.</li>
+      <li><strong>Competitive ML:</strong> Kaggle Grandmaster (Notebooks), peak rank #34 globally across 60+ competitions; 1st of 2,234 teams in Binary Classification of Insurance Cross Selling.</li>
+    </ul>
+  </section>
 
-    <!-- SIDEBAR -->
-    <div class="side">
+  <section>
+    <h2>Research</h2>
+    <div class="pub-title"><a href="https://arxiv.org/abs/2605.19394">EmbGen: Teaching with Reassembled Corpora</a></div>
+    <div class="pub-authors">Arun K Lenin, Kai Rouse, Andrea Nicastro, Anna Leontjeva</div>
+    <div class="pub-meta">Lead author &middot; arXiv:2605.19394 &middot; May 2026</div>
+    <div class="pub-desc">Generating synthetic training data one document at a time loses the relationships that span documents. EmbGen reassembles source corpora before generation, so the resulting training data carries cross-document concept structure; it outperformed existing synthetic data generation baselines on internal benchmarks.</div>
+  </section>
 
-      <section>
-        <h2>Skills</h2>
-        <div class="skill-group">
-          <span class="label">Languages</span>
-          <span class="items">Python, PySpark, R, SQL, MATLAB, Bash</span>
-        </div>
-        <div class="skill-group">
-          <span class="label">ML / Deep Learning</span>
-          <span class="items">LLM fine-tuning, knowledge representation, synthetic data generation, pruning &amp; knowledge distillation, model souping, NER/PII detection, ensemble methods, multimodal VLM fine-tuning, reinforcement learning</span>
-        </div>
-        <div class="skill-group">
-          <span class="label">NLP &amp; Evaluation</span>
-          <span class="items">RoBERTa, BERT, RAG, prompt engineering, LLM-as-judge evaluation</span>
-        </div>
-        <div class="skill-group">
-          <span class="label">Algorithms &amp; Statistics</span>
-          <span class="items">UMAP, HDBSCAN, Gaussian Processes, submodular optimization, drift detection</span>
-        </div>
-        <div class="skill-group">
-          <span class="label">Cloud &amp; MLOps</span>
-          <span class="items">AWS SageMaker, HyperPod, vLLM, Kubernetes, MLflow, distributed training</span>
-        </div>
-      </section>
+  <section>
+    <h2>Experience</h2>
 
-      <section>
-        <h2>Education</h2>
-        <div class="edu-degree">B.Tech, Chemical Engineering</div>
-        <div class="edu-org">Minor: Data Driven Modeling &amp; Systems Engineering</div>
-        <div class="edu-org">Indian Institute of Technology Madras</div>
-        <div class="edu-year">2020</div>
-      </section>
+    <div class="role">
+      <div class="role-org-name">Commonwealth Bank of Australia, AI Labs <span class="role-org">&middot; Bengaluru, India</span></div>
 
-      <section>
-        <h2>Research</h2>
-        <div class="pub-item">
-          <a href="https://arxiv.org/abs/2605.19394"><em>EmbGen: Teaching with Reassembled Corpora</em></a><br>
-          Synthetic data generation algorithm for LLM fine-tuning; captures cross-document concept relationships.<br>
-          <span class="pub-status">Lead author · arXiv:2605.19394 · May 2026</span>
+      <div class="subrole">
+        <div class="role-head">
+          <span class="role-title">Data Scientist</span>
+          <span class="role-date">Jul 2026 - Present</span>
         </div>
-      </section>
-
-      <section>
-        <h2>Competitive ML (Kaggle)</h2>
-        <ul class="kaggle-list">
-          <li>Grandmaster (Notebooks) - currently top ~300 globally, peak rank #34</li>
-          <li>1st place - Insurance Cross Selling classification</li>
-          <li>2nd place globally - BitGrit NFT Prize Prediction</li>
-          <li>Gold medal - Iterative CatBoost Imputer</li>
-          <li>4th of 2,931 - AmExpert 2021 (American Express); AIR 15 - Univ.AI Hackathon</li>
-          <li>Notebook held #1 public score on a competition for 2+ years - 4,000+ forks</li>
+        <div class="role-blurb">Knowledge representation, LLM fine-tuning, model compression, and agentic AI safety research.</div>
+        <ul class="bullets">
+          <li><strong>Customer privacy protection, NER fine-tuning:</strong> replaced a deterministic rule-based system for detecting customer personal identifiers with a fine-tuned NER model. Designed a custom synthetic data generation framework to build the training set, improving accuracy ~15% over fine-tuning directly on the limited, noisy real data available; merged fine-tuned variants using model souping and applied Viterbi decoding with custom loss functions to lift sequence-level accuracy.</li>
+          <li><strong>Model compression:</strong> compressed the fine-tuned model with structured pruning and distillation to roughly half the size and 2-3x faster inference than the teacher, at under 1% performance drop, the deciding factor for deployment latency and cost.</li>
+          <li><strong>Agentic AI safety research (user vulnerability):</strong> leading research into how LLMs behave when a user discloses a vulnerability (mental health pressure, financial hardship, bereavement) as a secondary concern while pursuing a primary task in an agentic system. Built the scenario simulation framework and evaluation pipeline, and benchmarked behaviour across defined vulnerability classes and model families (Claude, GPT, and open-weight models) to establish which models handle which forms of vulnerability and what additional safeguards each requires. Under review, NeurIPS 2026.</li>
         </ul>
-      </section>
+      </div>
 
-      <section>
-        <h2>Leadership</h2>
-        <div class="leadership">
-          Designed the problem statement for a CBA India hackathon within two months of joining; designed and led a 3-week Gen AI hackathon for 30 graduate hires; mentored junior data scientists.
+      <div class="subrole">
+        <div class="role-head">
+          <span class="role-title">Senior Associate Data Scientist</span>
+          <span class="role-date">2024 - Jun 2026</span>
         </div>
-      </section>
-
+        <div class="role-blurb">Applied research team: LLM fine-tuning, agentic AI systems, and production ML infrastructure.</div>
+        <ul class="bullets">
+          <li><strong>EmbGen (lead author):</strong> designed a synthetic data generation algorithm capturing cross-document concept relationships, outperforming existing baselines on internal benchmarks; released as a first-authored preprint (arXiv:2605.19394).</li>
+          <li><strong>Domain LLM fine-tuning:</strong> fine-tuned an open-source LLM for a customer-facing banking task, adapting Synthetic Continued Pretraining to generate large volumes of training data from noisy, insufficient real data. The model learned internal bank taxonomy and responded more accurately to customer problems than frontier closed-weight models, making the case for deploying an open-source model in place of external APIs.</li>
+          <li><strong>Drift and anomaly detection:</strong> designed a methodology for detecting both distributional drift and semantic anomalies in deployed Gen AI agents, combining embedding-based domain representation with LLM-scored neighbourhood retrieval; outperformed projected Wasserstein distance on drift detection and Local Outlier Factor on anomaly detection across the evaluation datasets.</li>
+          <li><strong>Customer vulnerability detection (PoC):</strong> built the proof of concept the safety research above grew out of, identifying customer vulnerability in conversation so downstream systems can apply the right policy response, whether escalation, a support channel, or none.</li>
+          <li><strong>Training infrastructure:</strong> trained and fine-tuned LLMs at scale on AWS SageMaker and HyperPod, using vLLM for efficient inference, Kubernetes for distributed training, and MLflow for reproducible experiment tracking across projects.</li>
+        </ul>
+      </div>
     </div>
 
-    <!-- MAIN -->
-    <div class="main">
-
-      <section>
-        <h2>Experience</h2>
-
-        <div class="role">
-          <div class="role-org-name">Commonwealth Bank of Australia, AI Labs</div>
-
-          <div class="subrole">
-            <div class="role-head">
-              <span class="role-title">Data Scientist</span>
-              <span class="role-date">Jul 2026 - Present</span>
-            </div>
-            <div class="role-blurb">Knowledge representation, LLM fine-tuning, model compression, and agentic AI safety research.</div>
-            <ul class="bullets">
-              <li><strong>Customer privacy protection, NER fine-tuning and model compression:</strong> designed a synthetic data generation framework to fine-tune NER models for customer privacy detection; merged fine-tuned model variants using model souping and applied Viterbi decoding with custom loss functions to improve sequence-level accuracy; used structured pruning and knowledge distillation to produce a compact, low-latency model with under 1% performance drop from the teacher model.</li>
-              <li><strong>Agentic system user-vulnerability research:</strong> built an end-to-end framework simulating vulnerability scenarios that arise while users interact with agentic systems on a primary task, plus an evaluation pipeline to assess a benchmark dataset of these scenarios; studied frontier LLM behavior under different vulnerable circumstances as part of a responsible AI research effort.</li>
-            </ul>
-          </div>
-
-          <div class="subrole">
-            <div class="role-head">
-              <span class="role-title">Senior Associate Data Scientist</span>
-              <span class="role-date">2024 - Jun 2026</span>
-            </div>
-            <div class="role-blurb">Applied research team: LLM fine-tuning, agentic AI systems, MLOps.</div>
-
-            <div class="subgroup">LLM Fine-tuning &amp; Agentic Systems</div>
-            <ul class="bullets">
-              <li>Designed EmbGen, a synthetic data generation algorithm capturing cross-document concept relationships; outperformed existing baselines on internal benchmarks. Released as <em>"EmbGen: Teaching with Reassembled Corpora"</em> (arXiv:2605.19394), lead author; arXiv preprint, May 2026.</li>
-              <li>Fine-tuned an open-source LLM for a customer-facing banking task using an adapted Synthetic Continued Pretraining approach to generate large volumes of training data from noisy, insufficient real data; outperformed frontier closed-weight models, with the model learning internal bank taxonomy and responding more accurately to customer problems, enabling production deployment of an open-source model.</li>
-            </ul>
-
-            <div class="subgroup">MLOps &amp; Infrastructure</div>
-            <ul class="bullets">
-              <li>Trained and fine-tuned LLMs at scale on AWS SageMaker and HyperPod, with vLLM for efficient inference and Kubernetes for distributed training.</li>
-              <li>Used MLflow for experiment tracking across projects, keeping training runs reproducible.</li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="role">
-          <div class="role-head">
-            <span class="role-title">Senior Quantitative Model Solutions Specialist</span>
-            <span class="role-date">Jul 2022 - Jun 2024</span>
-          </div>
-          <div class="role-org">Wells Fargo</div>
-          <ul class="bullets">
-            <li>Built a Python tool for automated dashboard and PowerPoint generation of economic forecasts, with a UI for non-technical users - generating hundreds of slides within minutes.</li>
-            <li>Supported CCAR and Mid-Year Financial Assessment submissions for the PPNR model across six statistical forecast models; achieved a 90x efficiency gain through automation and integrated PSI monitoring into production controls.</li>
-            <li>Placed 9th globally (out of thousands of entries; 1 of 2 Indian teams in the top 10) in a customer attrition NLP challenge using RoBERTa, BERT, TF-IDF, and ensemble modeling.</li>
-          </ul>
-        </div>
-
-        <div class="role">
-          <div class="role-head">
-            <span class="role-title">Manager 1, Risk Analytics</span>
-            <span class="role-date">Oct 2020 - Jun 2022</span>
-          </div>
-          <div class="role-org">ICICI Bank</div>
-          <ul class="bullets">
-            <li>Developed a master rating scale using K-means clustering for PD bin formation in the retail portfolio.</li>
-            <li>Built a statistical profiling model for sales hiring using AHP and Mahalanobis distance on PCA-derived personality traits.</li>
-            <li>Automated SME model monitoring (PSI/CSI analysis, WOE recomputation) and validated CECL PD-LGD and ARIMAX models across 21 retail segments.</li>
-          </ul>
-        </div>
-
-      </section>
-
+    <div class="role">
+      <div class="role-head">
+        <span class="role-title">Senior Quantitative Model Solutions Specialist <span class="role-org">&middot; Wells Fargo &middot; Bengaluru, India</span></span>
+        <span class="role-date">Jul 2022 - Jun 2024</span>
+      </div>
+      <ul class="bullets">
+        <li>Supported CCAR and Mid-Year Financial Assessment submissions for the Pre-Provision Net Revenue model, running six statistical forecast models and analysing the key macroeconomic drivers behind each.</li>
+        <li>Achieved a 90x efficiency gain across the forecast process through Python automation, and integrated PSI monitoring into the production control process.</li>
+           <li>Built a full-stack forecasting tool (backend, UI, and automated PowerPoint generation) giving leadership instant access to economic forecasts and prior-quarter comparisons, replacing a manual Excel process that had taken analysts several days per cycle.</li>
+        <li>Placed 9th globally out of thousands of entries, one of two Indian teams in the top 10, in a customer attrition NLP challenge, using RoBERTa, BERT, AllenNLP, TF-IDF, Gensim topic modeling, and weighted ensembles over PCA components.</li>
+      </ul>
     </div>
-  </div>
+
+    <div class="role">
+      <div class="role-head">
+        <span class="role-title">Manager 1, Risk Analytics <span class="role-org">&middot; ICICI Bank &middot; Mumbai, India</span></span>
+        <span class="role-date">Oct 2020 - Jun 2022</span>
+      </div>
+      <ul class="bullets">
+        <li>Developed a master rating scale using K-means clustering for PD bin formation across the retail portfolio.</li>
+           <li>Built a statistical profiling model for sales hiring using AHP and Mahalanobis distance over PCA-derived personality traits.</li>
+        <li>Automated SME model monitoring, covering PSI/CSI stability analysis, feature recategorisation, and WOE recomputation in production Python scripts.</li>
+        <li>Validated US GAAP CECL models: automated PD-LGD aggregation for the retail portfolio and validated ARIMAX models across 21 retail segments, with systemic factor estimation via Nelder-Mead optimisation.</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <section>
+    <h2>Competitive Machine Learning</h2>
+    <ul class="bullets">
+      <li><strong>Kaggle Grandmaster (Notebooks)</strong>: peak rank #34 globally, currently top ~300; 60+ global competitions.</li>
+      <li><strong>1st of 2,234 teams</strong>: Binary Classification of Insurance Cross Selling. Also 5th of 2,606 (Regression with an Abalone Dataset), 8th of 2,199 (Steel Plate Defect Prediction), 8th of 1,908 (Binary Prediction of Smoker Status using Bio-Signals), and 17th of 3,022 (Predicting F1 Pit Stops).</li>
+      <li><strong>2nd globally</strong>: BitGrit NFT Prize Prediction. <strong>4th of 2,931</strong>: AmExpert 2021, the American Express machine learning hackathon. <strong>AIR 15</strong>: Univ.AI Hackathon, certificate of excellence in the Geoffrey Hinton Fellowship.</li>
+      <li>Notebook <em>Space Titanic: EDA &amp; Advanced Feature Engineering</em> held the highest public score on its competition for over two years and has been forked 4,000+ times, used by the community as a reference implementation for structured EDA and feature engineering.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="row"><span class="label">Languages:</span> Python, PySpark, SQL, R, MATLAB, Bash</div>
+    <div class="row"><span class="label">LLM &amp; Deep Learning:</span> supervised fine-tuning, LoRA/QLoRA adaptation, synthetic data generation, synthetic continued pretraining, knowledge representation, structured pruning, distillation, quantization, model souping, constrained/Viterbi decoding, custom loss functions, NER &amp; PII detection, multimodal VLM fine-tuning, reinforcement learning</div>
+    <div class="row"><span class="label">NLP &amp; Evaluation:</span> RoBERTa, BERT, RAG, prompt engineering, LLM-as-judge evaluation, benchmark and eval-pipeline design</div>
+    <div class="row"><span class="label">Algorithms &amp; Statistics:</span> UMAP, HDBSCAN, Gaussian Processes, submodular optimization, drift detection (Wasserstein), semantic anomaly detection, ensemble methods, time series forecasting (ARIMAX, SARIMA), K-means clustering, PCA, PSI/CSI analysis, Nelder-Mead optimisation</div>
+    <div class="row"><span class="label">Generative AI &amp; Agents:</span> multi-agent system design, agent evaluation and benchmark construction, AI safety and behavioural evaluation, responsible AI guardrails, agentic drift monitoring</div>
+    <div class="row"><span class="label">Cloud &amp; MLOps:</span> AWS SageMaker, AWS HyperPod, vLLM, Kubernetes, MLflow, distributed training</div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu-line"><strong>B.Tech, Chemical Engineering</strong>, Indian Institute of Technology (IIT) Madras, 2020</div>
+    <div class="edu-sub">Minor: Data Driven Modeling &amp; Systems Engineering. Coursework: Applied Time Series Analysis, Multivariate Data Analysis, Machine Learning for Engineering, Mathematics for Data Science.</div>
+    <div class="edu-sub">Projects: model identification with IPCA and NCA for face recognition and pipeline leak detection; SARIMA forecasting with ACF/PACF analysis; credit card fraud detection with SVMs (linear, quadratic and Gaussian kernels) at 91% accuracy.</div>
+  </section>
+
+  <section>
+    <h2>Leadership &amp; Mentoring</h2>
+    <ul class="bullets">
+      <li><strong>Hackathon design:</strong> designed and led a three-week Gen AI banking hackathon for 30 graduate hires, defining the agent architecture, evaluation rubrics, and synthetic data; every team shipped a working system. Also designed the problem statement for a CBA India hackathon within two months of joining.</li>
+      <li><strong>Mentoring and community:</strong> mentored junior data scientists through independent research projects, and co-built a competitive ML learning programme for the wider data science community.</li>
+      <li><strong>Recruitment:</strong> designed the graduate coding assessment and conducted campus recruitment at the IITs.</li>
+    </ul>
+  </section>
+
 </div>
 </body>
 </html>

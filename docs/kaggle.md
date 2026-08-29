@@ -4,12 +4,13 @@
 
 <p class="hero-eyebrow">Grandmaster · Notebooks</p>
 
-<p class="hero-tagline" markdown>**Kaggle Grandmaster (Notebooks)** — currently top ~300 globally, peak rank #34. Profile: [kaggle.com/arunklenin](https://www.kaggle.com/arunklenin)</p>
+<p class="hero-tagline" markdown>**Kaggle Grandmaster (Notebooks)**: currently top ~300 globally, peak rank #34. I've competed in 60+ global machine learning competitions. Profile: [kaggle.com/arunklenin](https://www.kaggle.com/arunklenin)</p>
 
 <div class="hero-stats" markdown>
   <span class="stat-chip"><strong>Peak #34</strong> highest global rank</span>
   <span class="stat-chip"><strong>1st</strong> Binary Classification of Insurance Cross Selling</span>
   <span class="stat-chip"><strong>2nd</strong> BitGrit NFT Prize Prediction, global</span>
+  <span class="stat-chip"><strong>60+</strong> global competitions entered</span>
 </div>
 
 </div>
@@ -20,9 +21,8 @@
 
 <div class="reveal" markdown>
 
-- **1st place** — Binary Classification of Insurance Cross Selling
-- **2nd place globally** — BitGrit NFT Prize Prediction ($1,000 and an NFT token)
-- **Gold medal** — Iterative CatBoost Imputer, a two-stage iterative imputation approach for categorical and numerical features
+- **1st place**: Binary Classification of Insurance Cross Selling
+- **2nd place globally**: BitGrit NFT Prize Prediction ($1,000 and an NFT token)
 
 </div>
 
@@ -32,9 +32,9 @@
 
 <div class="reveal" markdown>
 
-- **4th of 2,931** — AmExpert 2021, American Express machine learning hackathon
-- **AIR 15** — Univ.AI Hackathon, awarded a certificate of excellence in the Geoffrey Hinton Fellowship
-- **9th globally** — Wells Fargo customer attrition NLP challenge, one of two Indian teams in the top 10
+- **4th of 2,931**: AmExpert 2021, American Express machine learning hackathon
+- **AIR 15**: Univ.AI Hackathon, awarded a certificate of excellence in the Geoffrey Hinton Fellowship
+- **9th globally**: Wells Fargo customer attrition NLP challenge, one of two Indian teams in the top 10
 
 </div>
 
@@ -44,7 +44,7 @@
 
 <div class="pub-card reveal" markdown>
 
-**[Space Titanic: EDA & Advanced Feature Engineering](https://www.kaggle.com/code/arunklenin/space-titanic-eda-advanced-feature-engineering)** held the highest public score on the competition for over two years and has been forked 4,000+ times — used by the community as a reference implementation.
+**[Space Titanic: EDA & Advanced Feature Engineering](https://www.kaggle.com/code/arunklenin/space-titanic-eda-advanced-feature-engineering)** held the highest public score on the competition for over two years and has been forked 4,000+ times, and is used by the community as a reference implementation.
 
 </div>
 
