@@ -1,3 +1,8 @@
+---
+title: Contact
+description: "Get in touch with Arun K Lenin about LLM fine-tuning, synthetic data generation, production ML, or data science roles."
+---
+
 # Contact
 
 <p class="hero-eyebrow">Open to conversations</p>

@@ -1,3 +1,8 @@
+---
+title: Kaggle
+description: "Kaggle Grandmaster (Notebooks), peak global rank #34, 60+ machine learning competitions including a 1st place finish and a 2nd place global podium."
+---
+
 # Kaggle
 
 <div class="hero-body" markdown>
@@ -8,8 +13,8 @@
 
 <div class="hero-stats" markdown>
   <span class="stat-chip"><strong>Peak #34</strong> highest global rank</span>
-  <span class="stat-chip"><strong>1st</strong> Binary Classification of Insurance Cross Selling</span>
-  <span class="stat-chip"><strong>2nd</strong> BitGrit NFT Prize Prediction, global</span>
+  <span class="stat-chip"><strong>1st</strong> of 2,234 teams, Insurance Cross Selling</span>
+  <span class="stat-chip"><strong>2nd</strong> global, bitgrit NFT Price Prediction</span>
   <span class="stat-chip"><strong>60+</strong> global competitions entered</span>
 </div>
 
@@ -21,8 +26,8 @@
 
 <div class="reveal" markdown>
 
-- **1st place**: Binary Classification of Insurance Cross Selling
-- **2nd place globally**: BitGrit NFT Prize Prediction ($1,000 and an NFT token)
+- **1st place**: Binary Classification of Insurance Cross Selling, 1st of 2,234 teams as Team Cross Sellers ([read the case study](case-studies/insurance-cross-selling.md))
+- **2nd place globally**: bitgrit NFT Price Prediction, $1,000 and an NFT token ([read the case study](case-studies/bitgrit-nft-price-prediction.md))
 
 </div>
 

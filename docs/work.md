@@ -1,3 +1,8 @@
+---
+title: Experience
+description: "Six years across AI research and quantitative risk: LLM fine-tuning and model compression at Commonwealth Bank AI Labs, quantitative modeling at Wells Fargo, risk analytics at ICICI Bank."
+---
+
 # Experience
 
 <div class="highlights-strip" markdown>

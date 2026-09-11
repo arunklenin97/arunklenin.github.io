@@ -96,13 +96,13 @@ plugins:
       lang: en
       separator: '[\s\-_,:!=\[\]()"`/]+'
 
+
 # ============================================================
 # EXTRA CSS and JavaScript
 # ============================================================
 extra_css:
   - css/theme.css
   - css/custom.css
-  - css/extra.css
 
 extra_javascript:
   - js/site.js
@@ -114,6 +114,10 @@ nav:
   - About: index.md
   - Work: work.md
   - Kaggle: kaggle.md
+  - Case Studies:
+      - case-studies/index.md
+      - case-studies/insurance-cross-selling.md
+      - case-studies/bitgrit-nft-price-prediction.md
   - Contact: contact.md
 
 extra:
