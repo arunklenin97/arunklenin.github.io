@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="How a 1st-place solution to Kaggle's Binary Classification of Insurance Cross Selling competition was built.">
+        <meta name="description" content="How Team Cross Sellers won Kaggle's Binary Classification of Insurance Cross Selling (Playground S4E7) against 2,234 teams: a feature store, a three-stage stack of 78 weak learners, and a day-one post-processing find.">
       
       
         <meta name="author" content="Arun K Lenin">
@@ -15,6 +15,10 @@
         <link rel="canonical" href="https://arunklenin97.github.io/case-studies/insurance-cross-selling/">
       
       
+        <link rel="prev" href="../">
+      
+      
+        <link rel="next" href="../bitgrit-nft-price-prediction/">
       
       
       <link rel="icon" href="../../image/logo.svg">
@@ -22,7 +26,7 @@
     
     
       
-        <title>Insurance Cross Selling — Case Study - Arun K Lenin</title>
+        <title>Winning Insurance Cross Selling - Arun K Lenin</title>
       
     
     
@@ -52,8 +56,6 @@
     
       <link rel="stylesheet" href="../../css/custom.css">
     
-      <link rel="stylesheet" href="../../css/extra.css">
-    
     <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -64,6 +66,7 @@
   
   <!-- Variable-weight fonts: Material's v1 font loader only fetches 400/700,
      but the design uses intermediate weights (500-650). -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet"
   href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=JetBrains+Mono:wght@400;500;700&display=swap">
@@ -73,14 +76,17 @@
 
 
 <!-- Twitter Metadata -->
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 
 <!-- Open Graph metadata -->
-<meta property="og:title" content="Insurance Cross Selling — Case Study">
-<meta property="og:description" content="How a 1st-place solution to Kaggle's Binary Classification of Insurance Cross Selling competition was built.">
+<meta property="og:title" content="Winning Insurance Cross Selling">
+<meta property="og:description" content="How Team Cross Sellers won Kaggle's Binary Classification of Insurance Cross Selling (Playground S4E7) against 2,234 teams: a feature store, a three-stage stack of 78 weak learners, and a day-one post-processing find.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://arunklenin97.github.io//image/og-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arun K Lenin, Data Scientist at AI Labs, Commonwealth Bank">
 <meta property="og:url" content="https://arunklenin97.github.io/case-studies/insurance-cross-selling/">
-<meta property="og:image" content="https://arunklenin97.github.io//image/profile.jpeg">
 <meta property="og:site_name" content="Arun K Lenin">
 
 <!-- Primary Schema.org metadata (Dynamic for all pages) -->
@@ -88,9 +94,9 @@
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Insurance Cross Selling — Case Study",
+  "name": "Winning Insurance Cross Selling",
   "url": "https://arunklenin97.github.io/case-studies/insurance-cross-selling/",
-  "description": "How a 1st-place solution to Kaggle's Binary Classification of Insurance Cross Selling competition was built.",
+  "description": "How Team Cross Sellers won Kaggle's Binary Classification of Insurance Cross Selling (Playground S4E7) against 2,234 teams: a feature store, a three-stage stack of 78 weak learners, and a day-one post-processing find.",
   "author": {
     "@type": "Person",
     "name": "Arun K Lenin",
@@ -167,7 +173,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Insurance Cross Selling — Case Study
+              Winning Insurance Cross Selling
             
           </span>
         </div>
@@ -296,6 +302,28 @@
 
       </a>
     </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+    
+  
+  Case Studies
+
+        </a>
+      </li>
+    
   
 
       
@@ -443,6 +471,208 @@
       
   
   
+    
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+    
+      
+      
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../" class="md-nav__link ">
+              
+  
+  <span class="md-ellipsis">
+    Case Studies
+  </span>
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Case Studies
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    Winning Insurance Cross Selling
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    Winning Insurance Cross Selling
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#the-problem" class="md-nav__link">
+    <span class="md-ellipsis">
+      The problem
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#approach" class="md-nav__link">
+    <span class="md-ellipsis">
+      Approach
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Approach">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-made-the-difference" class="md-nav__link">
+    <span class="md-ellipsis">
+      What made the difference
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-did-not-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      What did not work
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#takeaways" class="md-nav__link">
+    <span class="md-ellipsis">
+      Takeaways
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../bitgrit-nft-price-prediction/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Predicting NFT Prices by Panel
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
   
   
     <li class="md-nav__item">
@@ -478,49 +708,66 @@
                   
 
 
-<p><a class="cs-back" href="../../kaggle/">← Back to Kaggle</a></p>
+<p><a class="cs-back" href="../">Back to case studies</a></p>
 <div class="cs-hero">
-<p><span class="cs-teaser-eyebrow">Case study · Kaggle</span></p>
+<p><span class="cs-teaser-eyebrow">Case study · Kaggle · 1st place</span></p>
 <h1 class="cs-hero-title" id="winning-insurance-cross-selling">Winning Insurance Cross Selling</h1>
-<p class="cs-hero-lede">DRAFT — lede goes here. Two or three sentences: what the competition asked for, and the one idea that made the winning solution different from the pack.</p>
+<p class="cs-hero-lede">Kaggle Playground Series S4E7 asked which existing insurance customers would respond to a vehicle-insurance cross-sell offer. Competing as Team Cross Sellers with <a href="https://www.kaggle.com/ravi20076">Ravi Ramakrishnan</a>, we finished 1st of 2,234 teams. The win came from process, not from a single clever feature: a disciplined CV scheme, a versioned feature store, and a three-stage stack deep enough to absorb 78 weak learners without overfitting.</p>
 </div>
 <div class="cs-glance">
 <div class="cs-glance-item"><span class="cs-glance-value">1st</span><span class="cs-glance-label">Final placement</span></div>
-<div class="cs-glance-item"><span class="cs-glance-value">—</span><span class="cs-glance-label">Competitors</span></div>
-<div class="cs-glance-item"><span class="cs-glance-value">—</span><span class="cs-glance-label">Final metric</span></div>
-<div class="cs-glance-item"><span class="cs-glance-value">—</span><span class="cs-glance-label">Duration</span></div>
+<div class="cs-glance-item"><span class="cs-glance-value">2,234</span><span class="cs-glance-label">Teams</span></div>
+<div class="cs-glance-item"><span class="cs-glance-value">78</span><span class="cs-glance-label">Weak learners</span></div>
+<div class="cs-glance-item"><span class="cs-glance-value">125+</span><span class="cs-glance-label">Experiments run</span></div>
 </div>
 <h2 id="the-problem">The problem</h2>
-<p>DRAFT — what was the prediction task, what did the data look like, and what made it hard? The interesting part is usually the constraint: class imbalance, size, leakage, a metric that punishes the obvious approach.</p>
-<p class="cs-pullquote">DRAFT — the one-line insight that decided the competition.</p>
+<p>A large synthetic tabular dataset, generated from the well-known vehicle insurance cross-sell data, with a binary target: will this customer take the offer. 6,545 entrants, 2,425 participants, 2,234 teams and 15,844 submissions over a single month.</p>
+<p>Two properties of the data shaped every decision that followed. First, the dataset was big enough that cross-validation tracked the leaderboard almost exactly, so local CV could be trusted and there was very little overfitting risk to defend against. Second, that same size made every experiment expensive. The binding constraint was not ideas, it was how many ideas could be trained, scored, and compared inside a month.</p>
+<p class="cs-pullquote">When CV and the leaderboard agree, the competition stops being a modeling problem and becomes a throughput problem.</p>
 
 <h2 id="approach">Approach</h2>
 <ol class="cs-steps">
 <li>
-<p class="cs-step-title">DRAFT — first move</p>
+<p class="cs-step-title">Fix the validation scheme first, then never touch it</p>
 
-What you did first and why. Baseline, validation scheme, the thing you had to get right before anything else.</li>
+One CV scheme for the entire month: <code>StratifiedKFold(n_splits=5, shuffle=True, random_state=42)</code>. Every model, every feature set, and every blend was scored the same way, which made scores from different weeks directly comparable. We also settled the training data question early and kept three variants in play: competition data alone, competition plus the supplementary original dataset, and competition data with the supplementary set added in full to each fold. The third gave the strongest CV and became the primary setup.</li>
 <li>
-<p class="cs-step-title">DRAFT — feature engineering</p>
+<p class="cs-step-title">Build a feature store instead of ad-hoc features</p>
 
-The features that mattered. Which ones moved the metric, and which intuitive ones didn't.</li>
+Feature ideas were collated into a versioned store (twelve versions by the end) that emitted ready-to-use datasets for downstream experiments. Candidate features were screened on a single fold with a plain CatBoost model, and tested against the competition's synthetic training data only, so signal leaking in from the supplementary dataset could not flatter a feature. Centralizing this is what made brute-force experimentation viable: no experiment ever waited on feature code.</li>
 <li>
-<p class="cs-step-title">DRAFT — modelling</p>
+<p class="cs-step-title">Commit real hardware and treat it as an MLOps problem</p>
 
-Model families, what won, how they were tuned.</li>
+We stepped off Kaggle's free compute onto A6000, A6000 Ada, A100, A5000, RTX 4090 and RTX 3090 hardware. Alongside it went the unglamorous scaffolding: a standard file and model naming convention, a well organized GitHub repository, and per-model CV and leaderboard tracking. That bookkeeping is what let us pick the right mix of models at the end rather than guessing.</li>
 <li>
-<p class="cs-step-title">DRAFT — ensembling</p>
+<p class="cs-step-title">Stack deliberately across two model families</p>
 
-How the final submission was assembled.</li>
+Three stages. Stages 1 and 2 each trained the same diverse pool: LightGBM (manual and LAMA), CatBoost, DenseLight and MLP neural networks, TabResNet, TabTransformer and AutoInt. Each pool ran both on the complete training data and as component models on natural segments of the data, previously insured and vehicle damage, alone and combined. Stage 3 was a single XGBoost stacker over selected out-of-fold predictions from both earlier stages. Tree models were stacked onto neural networks and neural networks onto tree models, on purpose: the diversity between the two families was worth more than any individual model's strength.</li>
+<li>
+<p class="cs-step-title">Exploit the duplicate overlap from day one</p>
+
+Rows duplicated between the original dataset and the competition train and test splits allowed a target-reversal post-processing step. We found it on day one and every submission we made from then on, including the AutoML track entry and both final selections, carried it.</li>
 </ol>
 <div class="cs-band">
 <h3 id="what-made-the-difference">What made the difference</h3>
-<p>DRAFT — the honest answer to "why did this win and the 2nd place not?" This is the section other data scientists read.</p>
+<p>Three things, in order of impact.</p>
+<p><strong>Throughput, protected by a fixed CV scheme.</strong> 125+ experiments in a month is only useful if the scores are comparable. Freezing the fold split on day one turned a pile of runs into a ranked list.</p>
+<p><strong>Diversity across families, not depth within one.</strong> CatBoost with categorical features was the single best model, but the gains came from stacking neural architectures with it, not from tuning it harder.</p>
+<p><strong>Deviating from the default.</strong> We deliberately kept XGBoost out of the weak-learner pool. In isolation those models scored well, but adding them never improved the final CV. XGBoost earned its place only as the last-stage stacker, which turned out to be the strongest option for the CV to leaderboard relationship.</p>
 </div>
-<h2 id="what-id-do-differently">What I'd do differently</h2>
-<p>DRAFT — optional but high-signal. Shows judgement rather than just a result.</p>
+<h2 id="what-did-not-work">What did not work</h2>
+<p>Worth recording, because the failures were not obvious in advance:</p>
+<ul>
+<li><strong>CatBoost as the stacker.</strong> Strong as a weak learner, weak as the final combiner.</li>
+<li><strong>XGBoost weak learners.</strong> Good standalone CV, no contribution to the ensemble.</li>
+<li><strong>Linear blending, Optuna, and hill climbing</strong> for weight search.</li>
+<li><strong>Harmonic and geometric mean generalizations</strong> of the blend.</li>
+<li><strong>LAMA dense models</strong>, which caused memory overflows once stacking was layered on top.</li>
+</ul>
+<h2 id="takeaways">Takeaways</h2>
+<p>Committing real compute changes what is possible to try, and experiment tracking decides whether those tries add up to anything. Both are MLOps concerns rather than modeling ones, and neither is scored directly by the leaderboard, which is exactly why they are where the margin lives. And the norm is worth deviating from when the evidence says so: leaving the most popular gradient-boosting library out of the first two stages is what made the third stage work.</p>
 <hr />
-<p>Competition profile: <a href="https://www.kaggle.com/arunklenin">kaggle.com/arunklenin</a></p>
+<p>Full writeup on Kaggle: <a href="https://www.kaggle.com/competitions/playground-series-s4e7/writeups/cross-sellers-winning-approach-team-cross-sellers">Winning approach, Team Cross Sellers</a> · Competition profile: <a href="https://www.kaggle.com/arunklenin">kaggle.com/arunklenin</a></p>
 
 
 
