@@ -26,9 +26,9 @@ hide:
 
 ## The problem
 
-Four tables joined on `collection_id`: the NFTs themselves, the collections they belong to, and per-collection Twitter statistics. The target was `last_sale_price` and the metric was RMSE.
+Four tables joined on a shared collection identifier: the NFTs themselves, the collections they belong to, and per-collection Twitter statistics. The target was the last sale price and the metric was RMSE.
 
-The data fought back in three specific ways. The price distribution was heavily skewed with a long tail of outliers. Most features were discrete rather than continuous, so treating them as numeric threw away information. And one feature, `openrarity_rank`, carried 15,556 distinct categories, which is unusable as-is for any encoding that produces a column per level.
+The data fought back in three specific ways. The price distribution was heavily skewed with a long tail of outliers. Most features were discrete rather than continuous, so treating them as numeric threw away information. And one feature, a rarity rank, carried 15,556 distinct categories, which is unusable as-is for any encoding that produces a column per level.
 
 Underneath all of that was the real difficulty: fitted globally, the features explained very little. There was no single strong relationship to find.
 
@@ -45,17 +45,17 @@ A log transformation of the NFT price turned the target into the chi-square-like
 
 <li markdown>
 <p class="cs-step-title">Treat the discrete features as what they are</p>
-`openrarity_rank` and `openrarity_max_rank` had fewer unique values than 10% of the population, so they became categorical with an explicit bin for missing rather than being imputed. `openrarity_score` was filled with zero, since a missing score means no score exists. Sales and creation dates turned out to cluster on a handful of days, each under 1% of the population, so the date fields became categorical too, with `sale_year`, `sale_month`, and the gap between creation and sale derived from them. Features with a single unique value (`platform_fees`, `has_website`, `has_own_twitter`) were dropped.
+The rarity rank and a related max-rank feature had fewer unique values than 10% of the population, so they became categorical with an explicit bin for missing rather than being imputed. The rarity score was filled with zero, since a missing score means no score exists. Sales and creation dates turned out to cluster on a handful of days, each under 1% of the population, so the date fields became categorical too, with sale year, sale month, and the gap between creation and sale derived from them. Features with a single unique value, such as platform fees and website or Twitter presence flags, were dropped.
 </li>
 
 <li markdown>
 <p class="cs-step-title">Encode high cardinality by population, not by level</p>
-Rare categories were clubbed first, collapsing `openrarity_rank` from 15,556 levels to 2 and `openrarity_max_rank` from 11 to 9, at which point one-hot encoding became parsimonious enough to use. Everything else went through count-based label encoding, ranking each category by how much of the population sits in it. That handles high and low cardinality with the same mechanism and keeps the feature count flat. Two processed datasets came out of this stage, one with the transformation applied and one without, and both were carried through modeling.
+Rare categories were clubbed first, collapsing one rarity-rank feature from 15,556 levels to 2 and a related max-rank feature from 11 to 9, at which point one-hot encoding became parsimonious enough to use. Everything else went through count-based label encoding, ranking each category by how much of the population sits in it. That handles high and low cardinality with the same mechanism and keeps the feature count flat. Two processed datasets came out of this stage, one with the transformation applied and one without, and both were carried through modeling.
 </li>
 
 <li markdown>
 <p class="cs-step-title">Fit a panel instead of a model</p>
-The core idea. `KMeans` with k chosen by an elbow visualizer split the data into 25 subsets, and each subset got its own fitted model. I wrote three reusable functions around this: `panel` fits one algorithm with fixed hyperparameters across every subset, `panel_tune` runs `RandomizedSearchCV` per subset, and `panel_pre_tune` replays the hyperparameters `panel_tune` found so the expensive search runs once rather than every time. Subsets holding train but no test rows are skipped; leftover test rows with no matching train subset are pooled at the end and fitted against the rest of the data, so nothing is dropped.
+The core idea. K-means clustering, with k chosen by an elbow visualizer, split the data into 25 subsets, and each subset got its own fitted model. Around this I built a small reusable pipeline: one path fits a single algorithm with fixed hyperparameters across every subset, another runs a randomized hyperparameter search per subset, and a third replays the hyperparameters that search found so the expensive tuning step runs once rather than every time. Subsets holding train but no test rows are skipped; leftover test rows with no matching train subset are pooled at the end and fitted against the rest of the data, so nothing is dropped.
 </li>
 
 <li markdown>

@@ -38,7 +38,7 @@ Two properties of the data shaped every decision that followed. First, the datas
 
 <li markdown>
 <p class="cs-step-title">Fix the validation scheme first, then never touch it</p>
-One CV scheme for the entire month: `StratifiedKFold(n_splits=5, shuffle=True, random_state=42)`. Every model, every feature set, and every blend was scored the same way, which made scores from different weeks directly comparable. We also settled the training data question early and kept three variants in play: competition data alone, competition plus the supplementary original dataset, and competition data with the supplementary set added in full to each fold. The third gave the strongest CV and became the primary setup.
+One CV scheme for the entire month: a stratified 5-fold split, shuffled with a fixed random seed. Every model, every feature set, and every blend was scored the same way, which made scores from different weeks directly comparable. We also settled the training data question early and kept three variants in play: competition data alone, competition plus the supplementary original dataset, and competition data with the supplementary set added in full to each fold. The third gave the strongest CV and became the primary setup.
 </li>
 
 <li markdown>
